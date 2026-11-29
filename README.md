@@ -47,3 +47,7 @@ php -S localhost:8000      # abra http://localhost:8000
 ## English
 
 **Project 1 – Doces da Vovó** ("Grandma's Sweets") is a website for a fictional sweet shop: responsive layout, product showcase, WhatsApp ordering, a validated contact form and PHP form handling. **Project 2 – Energia Fitness** is a gym website with membership plans and a sign-up form.
+
+## Licença
+
+[PolyForm Noncommercial 1.0.0](LICENSE.md): livre para usar, estudar e modificar para fins não comerciais. Uso comercial ou venda não é permitido sem autorização.
